@@ -1,0 +1,29 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Artefak lab sensitif / ukuran besar (jangan push sample malware atau dump mentah ke GitHub)
+*.pcap
+*.pcapng
+*.evtx
+*.vmem
+*.dmp
+*.raw
+*.iso
+*.ova
+*.vmdk
+samples/
+artifacts/raw/
+
+# File arsip & credentials
+*.zip
+*.7z
+*.rar
+.env
+*.key
+*.pem
